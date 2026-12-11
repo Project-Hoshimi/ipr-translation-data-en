@@ -146,7 +146,7 @@
   "activity.characterSelect.cell.disable.stamina": "Lack of HP",
   "activity.characterSelect.cell.disable.staminaMax": "Max HP",
   "activity.characterSelect.costume": "Outfit",
-  "activity.characterSelect.duration": "{0} estimated time",
+  "activity.characterSelect.duration": "Estimated time",
   "activity.characterSelect.duration.refresh": "{0} Refresh",
   "activity.characterSelect.skill": "Yell",
   "activity.costume.change.sheet.description": "Changes will be reflected in Work outfit.",
