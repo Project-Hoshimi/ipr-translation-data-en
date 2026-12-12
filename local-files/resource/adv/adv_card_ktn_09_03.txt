@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=fessmall-01-evening src=env_adv_2d_fessmall-01-evening] backgrounds=[background id=tokyohall-00-noon src=env_adv_2d_tokyohall-00-noon] backgrounds=[background id=cemetery-00-noon src=env_adv_2d_cemetery-00-noon] backgrounds=[background id=photostudio-00-noon src=env_adv_2d_photostudio-00-noon]]
 [actorgroup actors=[actor id=ktn body=mdl_chr_ktn-idol-03_body face=mdl_chr_ktn-base-00_face hair=mdl_chr_ktn-idol-03_hair]]
-[title title=Nagase Kotono Episode 3: I Won't Hesitate Anymore]
+[title title=Kotono Nagase Episode 3: I Won't Hesitate Anymore]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":0.0,"_duration":43.1999994914,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_moon-01 clip=\{"_startTime":43.6999994914,"_duration":41.7000030517,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_tokyodorm-01 clip=\{"_startTime":86.7666697184,"_duration":57.5000071207,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

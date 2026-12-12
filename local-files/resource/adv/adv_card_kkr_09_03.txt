@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=bigpool-00-noon src=env_adv_2d_bigpool-00-noon] backgrounds=[background id=office-01-000-night src=env_adv_3d_office-01-000-night]]
 [actorgroup actors=[actor id=kkr body=mdl_chr_kkr-mizg-02_body face=mdl_chr_kkr-base-00_face hair=mdl_chr_kkr-mizg-02_hair]]
-[title title=Akazaki Kokoro Episode 3 I'll Support Them Properly]
+[title title=Kokoro Akazaki Episode 3 I'll Support Them Properly]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":0.0,"_duration":57.152429108,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pretty-01 volume=0.9 clip=\{"_startTime":57.652429108,"_duration":60.563520916,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_tokyo-01 clip=\{"_startTime":118.715950024,"_duration":36.4840560793,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

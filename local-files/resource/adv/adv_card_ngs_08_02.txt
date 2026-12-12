@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=lesson-01 src=env_adv_3d_lesson-01-000-noon] backgrounds=[background id=tokyoconference-00-noon src=env_adv_2d_tokyoconference-00-noon]]
 [actorgroup actors=[actor id=ngs body=mdl_chr_ngs-trng-00_body face=mdl_chr_ngs-base-00_face hair=mdl_chr_ngs-base-00_hair]]
-[title title=Ibuki Nagisa 2 I'm Gonna Explode!]
+[title title=Nagisa Ibuki 2 I'm Gonna Explode!]
 [backgroundlayoutgroup layouts=[backgroundlayout id=lesson-01] captures=[backgroundcapture id=c_hlesson_02 setting=\{"focalLength":40.0,"transform":\{"position":\{"x":-3.630000114440918,"y":1.2999999523162842,"z":-0.15000000596046449\},"rotation":\{"x":0.0,"y":45.79999923706055,"z":0.0\},"scale":\{"x":1.0,"y":1.0,"z":1.0\}\},"dofSetting":\{"active":false,"focalPoint":4.0,"fNumber":4.0,"maxBlurSpread":3.0\}\}] clip=\{"_startTime":0.0,"_duration":0.0,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [actorlayoutgroup layouts=[actorlayout id=ngs] clip=\{"_startTime":0.0,"_duration":0.0,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":0.0,"_duration":55.0201176643,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

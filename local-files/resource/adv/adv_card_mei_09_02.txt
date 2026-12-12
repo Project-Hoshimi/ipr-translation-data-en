@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=tokyoconference-00-noon src=env_adv_2d_tokyoconference-00-noon] backgrounds=[background id=office-01-000-noon src=env_adv_3d_office-01-000-noon] backgrounds=[background id=busstop-00-noon src=env_adv_2d_busstop-00-noon]]
 [actorgroup actors=[actor id=mei body=mdl_chr_mei-casl-01_body face=mdl_chr_mei-base-00_face hair=mdl_chr_mei-base-00_hair]]
-[title title=Hayasaka Mei 2 Mei Loves All the Fans]
+[title title=Mei Hayasaka 2 Mei Loves All the Fans]
 [bgm bgm=sud_bgm_adv_tokyo-01 clip=\{"_startTime":0.0,"_duration":68.4770287835,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":69.6000002861,"_duration":44.530817334300007,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":117.0000023206,"_duration":73.1393812186,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

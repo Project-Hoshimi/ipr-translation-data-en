@@ -1,7 +1,7 @@
 [backgroundgroup backgrounds=[background id=dressingroom-00-noon src=env_adv_2d_dressingroom-00-noon] backgrounds=[background id=tokyocorridor-00-noon src=env_adv_2d_tokyocorridor-00-noon] backgrounds=[background id=tokyoconference-00-noon src=env_adv_2d_tokyoconference-00-noon]]
 [actorgroup actors=[actor id=rui body=mdl_chr_rui-idol-00_body face=mdl_chr_rui-base-00_face hair=mdl_chr_rui-base-00_hair]]
 [actorlayoutgroup layouts=[actorlayout id=rui] clip=\{"_startTime":0.0,"_duration":0.0,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
-[title title=Tendo Rui Episode 1 Just Me Alone?]
+[title title=Rui Tendo Episode 1 Just Me Alone?]
 [bgm bgm=sud_bgm_adv_backstage-01 clip=\{"_startTime":1.4333332658,"_duration":47.517343513,"_easeInDuration":0.0,"_easeOutDuration":1.0,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pretty-01 clip=\{"_startTime":49.1506766835,"_duration":12.8293923537,"_easeInDuration":0.0,"_easeOutDuration":1.0,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [fade from=1 to=1 clip=\{"_startTime":0.0,"_duration":0.8,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

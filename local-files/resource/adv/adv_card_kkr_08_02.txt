@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=onsenlobby-00-noon src=env_adv_2d_onsenlobby-00-noon] backgrounds=[background id=hokkastreet-00-noon src=env_adv_2d_hokkastreet-00-noon] backgrounds=[background id=ramen-00-noon src=env_adv_2d_ramen-00-noon]]
 [actorgroup actors=[actor id=kkr body=mdl_chr_kkr-casl-01_body face=mdl_chr_kkr-base-00_face hair=mdl_chr_kkr-base-00_hair]]
-[title title=Akazaki Kokoro Episode 2 If You Don't Burn Calories]
+[title title=Kokoro Akazaki Episode 2 If You Don't Burn Calories]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":0.0,"_duration":10.2670980294,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_comical-01 clip=\{"_startTime":10.7670982837,"_duration":56.0658782165,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pretty-01 clip=\{"_startTime":68.8900965769,"_duration":20.2938352428,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

@@ -2,7 +2,7 @@
 [backgroundlayoutgroup layouts=[backgroundlayout id=env_adv_3d_office-01-000-noon] captures=[backgroundcapture id=c_toffice_02 setting=\{"focalLength":35.0,"transform":\{"position":\{"x":6.0,"y":1.2300000190734864,"z":-1.2599999904632569\},"rotation":\{"x":0.0,"y":229.0,"z":0.0\},"scale":\{"x":1.0,"y":1.0,"z":1.0\}\},"dofSetting":\{"active":false,"focalPoint":4.0,"fNumber":4.0,"maxBlurSpread":3.0\}\}] clip=\{"_startTime":0.0,"_duration":0.0,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [actorgroup actors=[actor id=rei body=mdl_chr_rei-casl-00_body face=mdl_chr_rei-base-00_face hair=mdl_chr_rei-base-00_hair others=mdl_prp_smartphone-normal-l01_smartphone]]
 [actorrenderer id=rei assets=mdl_prp_smartphone-normal-l01_smartphone]
-[title title=Ichinose Rei 1 I Need Some Love Advice]
+[title title=Rei Ichinose 1 I Need Some Love Advice]
 [bgm bgm=sud_bgm_adv_tension-01 clip=\{"_startTime":0.0,"_duration":22.1000005722,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_tokyo-01 volume=1 clip=\{"_startTime":26.2666672389,"_duration":56.5259267171,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pop-01 volume=1 clip=\{"_startTime":85.5666682561,"_duration":45.1666631063,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

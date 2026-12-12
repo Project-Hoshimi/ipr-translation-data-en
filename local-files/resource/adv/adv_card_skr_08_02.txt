@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=schoolyard-00-noon src=env_adv_2d_schoolyard-00-noon] backgrounds=[background id=osaka-00-night src=env_adv_2d_osaka-00-night]]
 [actorgroup actors=[actor id=skr body=mdl_chr_skr-trng-00_body face=mdl_chr_skr-base-00_face hair=mdl_chr_skr-base-00_hair]]
-[title title=Kawasaki Sakura Episode 2 I Don't Want Anyone to Give Up Their Dreams]
+[title title=Sakura Kawasaki Episode 2 I Don't Want Anyone to Give Up Their Dreams]
 [bgm bgm=sud_bgm_adv_plan-01 clip=\{"_startTime":0.0,"_duration":59.5257820288,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":62.466665268,"_duration":12.0247895097,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_comical-01 clip=\{"_startTime":77.9247931955,"_duration":37.3776295185,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

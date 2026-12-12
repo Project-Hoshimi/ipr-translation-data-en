@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=env_adv_2d_tokyodormcorridor-00-noon src=env_adv_2d_tokyocorridor-00-noon] backgrounds=[background id=kawasakiliving-00-noon src=env_adv_2d_kawasakiliving-00-noon] backgrounds=[background id=env_adv_3d_lesson-01-000-noon src=env_adv_3d_lesson-01-000-noon]]
 [actorgroup actors=[actor id=skr body=mdl_chr_skr-trng-00_body face=mdl_chr_skr-base-00_face hair=mdl_chr_skr-base-00_hair] actors=[actor id=ktn body=mdl_chr_ktn-trng-00_body face=mdl_chr_ktn-base-00_face hair=mdl_chr_ktn-base-00_hair] actors=[actor id=hrk body=mdl_chr_hrk-casl-01_body face=mdl_chr_hrk-base-00_face hair=mdl_chr_hrk-base-00_hair]]
-[title title=Kawasaki Sakura Episode 3 Surprise‚ Surprise]
+[title title=Sakura Kawasaki Episode 3 Surprise‚ Surprise]
 [bgm bgm=sud_bgm_adv_tokyodorm-01 clip=\{"_startTime":0.0,"_duration":26.2508131702,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_studio-01 clip=\{"_startTime":26.7508131702,"_duration":60.6166252456,"_easeInDuration":0.0,"_easeOutDuration":1.0,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_main-01 volume=1 clip=\{"_startTime":88.53410966,"_duration":44.5784619174,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

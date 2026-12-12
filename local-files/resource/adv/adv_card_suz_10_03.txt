@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=env_photo_studio-00-000-noon src=env_adv_2d_photostudio-00-noon] backgrounds=[background id=env_adv_3d_office-01-000-night src=env_adv_3d_office-01-000-night] backgrounds=[background id=s3 src=env_adv_2d_flowerstage-00-noon]]
 [actorgroup actors=[actor id=suz body=mdl_chr_suz-idol-03_body face=mdl_chr_suz-base-00_face hair=mdl_chr_suz-idol-03_hair]]
-[title title=Narumiya Suzu Episode 3: A Joy Nothing Else Can Replace]
+[title title=Suzu Narumiya Episode 3: A Joy Nothing Else Can Replace]
 [bgm bgm=sud_bgm_adv_meeting-01 clip=\{"_startTime":1.8533333492,"_duration":66.5133374137,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_tokyo-01 clip=\{"_startTime":69.6000007629,"_duration":15.7327939669,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":85.8333389599,"_duration":44.2402042071,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

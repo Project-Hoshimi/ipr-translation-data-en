@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=onsenlobby-00-noon src=env_adv_2d_onsenlobby-00-noon] backgrounds=[background id=onsenroom-00-noon src=env_adv_2d_onsenroom-00-noon]]
 [actorgroup actors=[actor id=rei body=mdl_chr_rei-casl-00_body face=mdl_chr_rei-base-00_face hair=mdl_chr_rei-base-00_hair others=mdl_prp_smartphone-normal-l01_smartphone]]
-[title title=Ichinose Rei Episode 2 Can I Come to your room?]
+[title title=Rei Ichinose Episode 2 Can I Come to your room?]
 [actorrenderer id=rei assets=mdl_prp_smartphone-normal-l01_smartphone]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":1.4133334637,"_duration":39.2533350148,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_dangerous-01 clip=\{"_startTime":43.8666687487,"_duration":60.7666605631,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

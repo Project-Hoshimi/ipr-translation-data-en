@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=dancestudiocorridor-00-noon src=env_adv_2d_dancestudiocorridor-00-noon] backgrounds=[background id=office-01-000-evening src=env_adv_3d_office-01-000-evening]]
 [actorgroup actors=[actor id=yu body=mdl_chr_yu-trng-00_body face=mdl_chr_yu-base-00_face hair=mdl_chr_yu-base-00_hair others=mdl_prp_smartphone-normal-l00_smartphone]]
-[title title=Suzumura Yu 1: Because She Won't Tell Me]
+[title title=Yu Suzumura 1: Because She Won't Tell Me]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":1.3666667025,"_duration":52.0109520275,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":56.0666666667,"_duration":40.9974826694,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pretty-01 clip=\{"_startTime":100.8667798083,"_duration":39.1516113438,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

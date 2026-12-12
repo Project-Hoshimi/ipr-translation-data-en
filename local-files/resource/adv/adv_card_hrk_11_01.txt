@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=s1 src=env_adv_3d_office-01-000-noon] backgrounds=[background id=s2 src=env_adv_3d_office-00-000-noon] backgrounds=[background id=hoshireception-00-noon src=env_adv_2d_hoshireception-00-noon] backgrounds=[background id=stagesleeves-00-noon src=env_adv_2d_stagesleeves-00-noon]]
 [actorgroup actors=[actor id=hrk body=mdl_chr_hrk-casl-01_body face=mdl_chr_hrk-base-00_face hair=mdl_chr_hrk-base-00_hair]]
-[title title=Saeki Haruko Episode 1 I Want to See Such a Sight]
+[title title=Haruko Saeki Episode 1 I Want to See Such a Sight]
 [bgm bgm=sud_bgm_adv_tokyo-01 clip=\{"_startTime":0.0,"_duration":60.9833348592,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_main-01 clip=\{"_startTime":61.4666681926,"_duration":27.5580273946,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_hoshimi-01 clip=\{"_startTime":90.4333333333,"_duration":50.5,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

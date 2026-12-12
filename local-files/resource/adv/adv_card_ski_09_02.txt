@@ -1,7 +1,7 @@
 [backgroundgroup backgrounds=[background id=office-01-000-night src=env_adv_3d_office-01-000-night] backgrounds=[background id=tokyoconference-00-night src=env_adv_2d_tokyoconference-00-night]]
 [backgroundlayoutgroup layouts=[backgroundlayout id=office-01-000-night] captures=[backgroundcapture id=c_toffice_02 setting=\{"focalLength":35.0,"transform":\{"position":\{"x":6.0,"y":1.2300000190734864,"z":-1.2599999904632569\},"rotation":\{"x":0.0,"y":229.0,"z":0.0\},"scale":\{"x":1.0,"y":1.0,"z":1.0\}\},"dofSetting":\{"active":false,"focalPoint":4.0,"fNumber":4.0,"maxBlurSpread":3.0\}\}] clip=\{"_startTime":0.0,"_duration":0.0,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [actorgroup actors=[actor id=ski body=mdl_chr_ski-casl-00_body face=mdl_chr_ski-base-00_face hair=mdl_chr_ski-base-00_hair]]
-[title title=Shiraishi Saki Episode 2: Please Let Me Compete One More Time]
+[title title=Saki Shiraishi Episode 2: Please Let Me Compete One More Time]
 [bgm bgm=sud_bgm_adv_tokyo-01 clip=\{"_startTime":0.0,"_duration":26.3666659992,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":26.8666659992,"_duration":42.7344669342,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_tension-01 clip=\{"_startTime":71.8999993325,"_duration":65.2333358765,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

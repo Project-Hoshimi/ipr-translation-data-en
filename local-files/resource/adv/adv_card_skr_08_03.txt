@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=schoolyard-00-noon src=env_adv_2d_schoolyard-00-noon] backgrounds=[background id=dressingroom-00-noon src=env_adv_2d_dressingroom-00-noon] backgrounds=[background id=baseballground-00-noon src=env_adv_2d_baseballground-00-noon]]
 [actorgroup actors=[actor id=skr body=mdl_chr_skr-trng-00_body face=mdl_chr_skr-base-00_face hair=mdl_chr_skr-base-00_hair]]
-[title title=Kawasaki Sakura Episode 3 It's a Competition!]
+[title title=Sakura Kawasaki Episode 3 It's a Competition!]
 [bgm bgm=sud_bgm_adv_plan-01 volume=1 clip=\{"_startTime":0.0,"_duration":49.0353035927,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_tension-01 clip=\{"_startTime":49.5353035927,"_duration":28.5911779403,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":81.1264849662,"_duration":28.9561286927,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

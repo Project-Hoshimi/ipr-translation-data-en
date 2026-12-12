@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=bigpool-00-noon src=env_adv_2d_bigpool-00-noon] backgrounds=[background id=tokyohall-00-night src=env_adv_2d_tokyohall-00-night] backgrounds=[background id=famires-00-night src=env_adv_2d_famires-00-night]]
 [actorgroup actors=[actor id=rio body=mdl_chr_rio-mizg-02_body face=mdl_chr_rio-base-00_face hair=mdl_chr_rio-mizg-02_hair]]
-[title title=Kanzaki Rio Episode 2 I Have to Find the Answer]
+[title title=Rio Kanzaki Episode 2 I Have to Find the Answer]
 [actorlayoutgroup layouts=[actorlayout id=rio] clip=\{"_startTime":0.0,"_duration":0.0,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_plan-01 clip=\{"_startTime":0.0,"_duration":32.7422679344,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":33.2422679344,"_duration":18.7658942064,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

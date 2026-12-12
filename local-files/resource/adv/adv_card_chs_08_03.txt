@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=dressingroom-00-noon src=env_adv_2d_dressingroom-00-noon] backgrounds=[background id=env_adv_2d_baseballground-00-noon src=env_adv_2d_baseballground-00-noon]]
 [actorgroup actors=[actor id=chs body=mdl_chr_chs-chia-00_body face=mdl_chr_chs-base-00_face hair=mdl_chr_chs-chia-00_hair]]
-[title title=Shiraishi Chisa Episode 3 An Idol Who Can Support Someone’s Heart]
+[title title=Chisa Shiraishi Episode 3 An Idol Who Can Support Someone’s Heart]
 [bgm bgm=sud_bgm_adv_backstage-01 clip=\{"_startTime":1.8000002067,"_duration":36.4532182811,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_plan-01 clip=\{"_startTime":38.7532184878,"_duration":39.4014987626,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_achieve-01 clip=\{"_startTime":79.3547126728,"_duration":25.7119472863,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

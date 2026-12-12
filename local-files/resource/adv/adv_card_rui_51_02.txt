@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=gamecenter-00-noon src=env_adv_2d_gamecenter-00-noon] backgrounds=[background id=shibuya-00-noon src=env_adv_2d_shibuya-00-noon]]
 [actorgroup actors=[actor id=rui body=mdl_chr_rui-schl-00_body face=mdl_chr_rui-base-00_face hair=mdl_chr_rui-hair-10_hair] actors=[actor id=yu body=mdl_chr_yu-schl-00_body face=mdl_chr_yu-base-00_face hair=mdl_chr_yu-base-00_hair] actors=[actor id=smr body=mdl_chr_smr-schl-00_body face=mdl_chr_smr-base-00_face hair=mdl_chr_smr-base-00_hair]]
-[title title=Tendo Rui Episode 2 Uniform + Shibuya + Birthday = ?]
+[title title=Rui Tendo Episode 2 Uniform + Shibuya + Birthday = ?]
 [bgm bgm=sud_bgm_adv_dangerous-01 clip=\{"_startTime":0.0,"_duration":44.8209297815,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":46.5042033753,"_duration":30.9958569286,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":78.0000603039,"_duration":23.3480955459,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

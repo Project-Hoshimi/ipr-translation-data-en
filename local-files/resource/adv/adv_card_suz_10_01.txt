@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=tokyotown-00-noon src=env_adv_2d_tokyotown-00-noon] backgrounds=[background id=tokyocorridor-00-noon src=env_adv_2d_tokyocorridor-00-noon] backgrounds=[background id=env_adv_3d_office-01-000-noon src=env_adv_3d_office-01-000-noon]]
 [actorgroup actors=[actor id=suz body=mdl_chr_suz-casl-01_body face=mdl_chr_suz-base-00_face hair=mdl_chr_suz-base-00_hair]]
-[title title=Narumiya Suzu Episode 1: A Song With Sentimental Value]
+[title title=Suzu Narumiya Episode 1: A Song With Sentimental Value]
 [bgm bgm=sud_bgm_adv_outside-01 clip=\{"_startTime":1.8066667199,"_duration":56.7198804136,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_meeting-01 volume=1 clip=\{"_startTime":61.5439041138,"_duration":56.3227625529,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_plan-01 clip=\{"_startTime":121.7666666667,"_duration":36.066666615,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

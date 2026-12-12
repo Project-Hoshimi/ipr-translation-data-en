@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=tokyohall-00-noon src=env_adv_2d_tokyohall-00-noon] backgrounds=[background id=3d_office_night src=env_adv_3d_living-01-000-noon] backgrounds=[background id=tokyodormcorridor-00-noon src=env_adv_2d_tokyodormcorridor-00-noon]]
 [actorgroup actors=[actor id=hrk body=mdl_chr_hrk-casl-00_body face=mdl_chr_hrk-base-00_face hair=mdl_chr_hrk-base-00_hair]]
-[title title=Saeki Haruko Episode 2 What's with This Crazy Downpour!?]
+[title title=Haruko Saeki Episode 2 What's with This Crazy Downpour!?]
 [bgm bgm=sud_bgm_adv_main-01 clip=\{"_startTime":0.0,"_duration":35.878663538,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_dangerous-01 clip=\{"_startTime":37.7229707399,"_duration":49.6563286624,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":88.1292524814,"_duration":17.9217687447,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

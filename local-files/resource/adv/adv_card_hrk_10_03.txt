@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=photostudio-00-noon src=env_adv_2d_photostudio-00-noon] backgrounds=[background id=apparelshop-00-noon src=env_adv_2d_apparelshop-00-noon]]
 [actorgroup actors=[actor id=hrk body=mdl_chr_hrk-pajm-00_body face=mdl_chr_hrk-base-00_face hair=mdl_chr_hrk-pajm-00_hair]]
-[title title=Saeki Haruko Episode 3 My Reliable and Precious]
+[title title=Haruko Saeki Episode 3 My Reliable and Precious]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":0.0,"_duration":76.5448523281,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_heart-01 clip=\{"_startTime":77.0315190234,"_duration":51.7179825461,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_main-01 clip=\{"_startTime":129.2628340001,"_duration":36.5103663127,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

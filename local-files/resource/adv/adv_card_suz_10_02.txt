@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=tokyocafe-00-noon src=env_adv_2d_tokyocafe-00-noon] backgrounds=[background id=env_adv_3d_office-01-000-noon src=env_adv_3d_office-01-000-noon] backgrounds=[background id=tokyotown-00-noon src=env_adv_2d_tokyotown-00-noon]]
 [actorgroup actors=[actor id=suz body=mdl_chr_suz-casl-00_body face=mdl_chr_suz-base-00_face hair=mdl_chr_suz-base-00_hair]]
-[title title=Narumiya Suzu Episode 2: I'm the Only One]
+[title title=Suzu Narumiya Episode 2: I'm the Only One]
 [bgm bgm=sud_bgm_adv_main-01 clip=\{"_startTime":0.0,"_duration":45.36884,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":48.1666666667,"_duration":43.4881185849,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_meeting-01 clip=\{"_startTime":92.16667,"_duration":51.8999973024,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

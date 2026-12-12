@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=tokyocorridor-00-noon src=env_adv_2d_tokyocorridor-00-noon] backgrounds=[background id=3d_office_night src=env_adv_3d_living-01-000-noon]]
 [actorgroup actors=[actor id=skr body=mdl_chr_skr-casl-01_body face=mdl_chr_skr-base-00_face hair=mdl_chr_skr-base-00_hair] actors=[actor id=ktn body=mdl_chr_ktn-casl-01_body face=mdl_chr_ktn-base-00_face hair=mdl_chr_ktn-base-00_hair] actors=[actor id=hrk body=mdl_chr_hrk-casl-01_body face=mdl_chr_hrk-base-00_face hair=mdl_chr_hrk-base-00_hair]]
-[title title=Kawasaki Sakura Episode 1 Family is Precious]
+[title title=Sakura Kawasaki Episode 1 Family is Precious]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":0.0,"_duration":55.1333334128,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_plan-01 clip=\{"_startTime":64.5666686376,"_duration":60.4666585287,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_tokyodorm-01 clip=\{"_startTime":126.1666650773,"_duration":18.633324178,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

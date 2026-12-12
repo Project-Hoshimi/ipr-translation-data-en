@@ -1,7 +1,7 @@
 [backgroundgroup backgrounds=[background id=3d_corridor_night src=env_adv_3d_living-01-000-night] backgrounds=[background id=3d_corridor_noon src=env_adv_3d_living-01-000-noon] backgrounds=[background id=env_adv_3d_garden-01-000-night src=env_adv_3d_garden-01-000-night]]
 [backgroundlayoutgroup layouts=[backgroundlayout id=3d_corridor_night] captures=[backgroundcapture id=c_tliving_01 setting=\{"focalLength":40.0,"transform":\{"position":\{"x":0.0,"y":1.1699999570846558,"z":-3.0\},"rotation":\{"x":0.0,"y":330.0,"z":0.0\},"scale":\{"x":1.0,"y":1.0,"z":1.0\}\},"dofSetting":\{"active":false,"focalPoint":4.0,"fNumber":4.0,"maxBlurSpread":3.0\}\}] clip=\{"_startTime":0.0,"_duration":0.0,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [actorgroup actors=[actor id=suz body=mdl_chr_suz-casl-01_body face=mdl_chr_suz-base-00_face hair=mdl_chr_suz-base-00_hair]]
-[title title=Narumiya Suzu Ep.03 Idol Santa Has Come]
+[title title=Suzu Narumiya Ep.03 Idol Santa Has Come]
 [bgm bgm=sud_bgm_adv_plan-01 clip=\{"_startTime":0.0,"_duration":44.3,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_comical-01 clip=\{"_startTime":44.8,"_duration":54.6,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_dangerous-01 volume=1 clip=\{"_startTime":99.9,"_duration":44.1,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

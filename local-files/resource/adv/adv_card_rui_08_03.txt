@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=photostudio-00-noon src=env_adv_2d_photostudio-00-noon] backgrounds=[background id=env_adv_3d_office-01-000-night src=env_adv_3d_office-01-000-night]]
 [actorgroup actors=[actor id=rui body=mdl_chr_rui-fest-02_body face=mdl_chr_rui-base-00_face hair=mdl_chr_rui-base-00_hair]]
-[title title=Tendo Rui Episode 3 Beyond the Clouds‚ Where No One Knows]
+[title title=Rui Tendo Episode 3 Beyond the Clouds‚ Where No One Knows]
 [actorlayoutgroup layouts=[actorlayout id=rui transform=\{"position":\{"x":0.0,"y":0.0,"z":0.0\},"rotation":\{"x":0.0,"y":0.0,"z":0.0\},"scale":\{"x":1.0,"y":1.0,"z":1.0\}\}] clip=\{"_startTime":0.0,"_duration":0.0,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_backstage-01 clip=\{"_startTime":0.0,"_duration":78.14567705,"_easeInDuration":0.0,"_easeOutDuration":1.0,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_meeting-01 clip=\{"_startTime":82.4666724522,"_duration":30.6487819432,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
