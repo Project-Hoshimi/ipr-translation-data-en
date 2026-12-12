@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=dancestudiocorridor-00-noon src=env_adv_2d_dancestudiocorridor-00-noon] backgrounds=[background id=env_adv_3d_office-01-000-evening src=env_adv_3d_office-01-000-evening]]
 [actorgroup actors=[actor id=mei body=mdl_chr_mei-casl-01_body face=mdl_chr_mei-base-00_face hair=mdl_chr_mei-base-00_hair]]
-[title title=Hayasaka Mei Episode 1: To Become an Idol Role Model Idol]
+[title title=Mei Hayasaka Episode 1: To Become an Idol Role Model Idol]
 [bgm bgm=sud_bgm_adv_main-01 clip=\{"_startTime":1.6,"_duration":58.14342,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [fade from=1 to=1 clip=\{"_startTime":0.0,"_duration":0.8,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [fade from=1 to=0 clip=\{"_startTime":1.5999999284,"_duration":0.8,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

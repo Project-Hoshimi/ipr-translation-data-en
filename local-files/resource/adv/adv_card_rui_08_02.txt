@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=tokyoconference-00-noon src=env_adv_2d_tokyoconference-00-noon] backgrounds=[background id=env_adv_2d_tokyocafe-00-noon src=env_adv_2d_tokyocafe-00-noon]]
 [actorgroup actors=[actor id=rui body=mdl_chr_rui-casl-00_body face=mdl_chr_rui-base-00_face hair=mdl_chr_rui-base-00_hair]]
-[title title=Tendo Rui Episode 2 The Best Way to Repay]
+[title title=Rui Tendo Episode 2 The Best Way to Repay]
 [actorlayoutgroup layouts=[actorlayout id=rui] clip=\{"_startTime":0.0,"_duration":0.0,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":0.0,"_duration":63.8871878942,"_easeInDuration":0.0,"_easeOutDuration":1.0,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_tension-01 clip=\{"_startTime":65.7738579751,"_duration":42.7293037095,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

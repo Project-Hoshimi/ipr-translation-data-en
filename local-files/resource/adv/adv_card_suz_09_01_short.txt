@@ -1,7 +1,7 @@
 [backgroundgroup backgrounds=[background id=office-01-000-noon src=env_adv_3d_office-01-000-noon] backgrounds=[background id=tokyoconference-00-noon src=env_adv_2d_tokyoconference-00-noon]]
 [backgroundlayoutgroup layouts=[backgroundlayout id=office-01-000-noon] captures=[backgroundcapture id=c_toffice_02 setting=\{"focalLength":35.0,"transform":\{"position":\{"x":6.0,"y":1.2300000190734864,"z":-1.2599999904632569\},"rotation":\{"x":0.0,"y":229.0,"z":0.0\},"scale":\{"x":1.0,"y":1.0,"z":1.0\}\},"dofSetting":\{"active":false,"focalPoint":4.0,"fNumber":4.0,"maxBlurSpread":3.0\}\}] clip=\{"_startTime":0.0,"_duration":0.0,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [actorgroup actors=[actor id=suz body=mdl_chr_suz-casl-00_body face=mdl_chr_suz-base-00_face hair=mdl_chr_suz-base-00_hair others=mdl_prp_smartphone-normal-l00_smartphone]]
-[title title=Narumiya Suzu 1: The Long-Awaited CM]
+[title title=Suzu Narumiya 1: The Long-Awaited CM]
 [bgm bgm=sud_bgm_adv_tokyo-01 clip=\{"_startTime":0.0,"_duration":43.9746030808,"_easeInDuration":0.0,"_easeOutDuration":1.0,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pretty-01 clip=\{"_startTime":44.4746031762,"_duration":16.5367349626,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [fade from=1 to=0 clip=\{"_startTime":0.0,"_duration":0.8,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

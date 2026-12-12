@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=jungle-00-noon src=env_adv_2d_jungle-00-noon] backgrounds=[background id=env_adv_3d_office-01-000-noon src=env_adv_3d_office-01-000-noon]]
 [actorgroup actors=[actor id=rei body=mdl_chr_rei-mizg-03_body face=mdl_chr_rei-base-00_face hair=mdl_chr_rei-mizg-03_hair]]
-[title title=Ichinose Rei Episode 3 Yes‚ I Love Them]
+[title title=Rei Ichinose Episode 3 Yes‚ I Love Them]
 [bgm bgm=sud_bgm_adv_outside-01 clip=\{"_startTime":1.44,"_duration":35.5493656611,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_main-01 clip=\{"_startTime":37.5000006239,"_duration":45.1733335495,"_easeInDuration":0.0,"_easeOutDuration":1.0,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pretty-01 clip=\{"_startTime":83.16667,"_duration":62.6333280807,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=tokyoconference-00-noon src=env_adv_2d_tokyoconference-00-noon] backgrounds=[background id=shrine-00-noon src=env_adv_2d_shrine-01-noon] backgrounds=[background id=env_adv_3d_office-01-000-noon src=env_adv_3d_office-01-000-noon]]
 [actorgroup actors=[actor id=ktn body=mdl_chr_ktn-casl-01_body face=mdl_chr_ktn-base-00_face hair=mdl_chr_ktn-base-00_hair]]
-[title title=Nagase Kotono Episode 3 As Thanks for the New Year’s Money]
+[title title=Kotono Nagase Episode 3 As Thanks for the New Year’s Money]
 [bgm bgm=sud_bgm_adv_comical-01 clip=\{"_startTime":0.0,"_duration":66.2000064216,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":71.9000062308,"_duration":51.7999796551,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_outside-01 clip=\{"_startTime":124.9999787651,"_duration":68.0666493734,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

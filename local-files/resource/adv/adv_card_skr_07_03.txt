@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=themepark-00-noon src=env_adv_2d_themepark-00-noon] backgrounds=[background id=office-01-000-noon src=env_adv_3d_office-01-000-noon]]
 [actorgroup actors=[actor id=skr body=mdl_chr_skr-sail-00_body face=mdl_chr_skr-base-00_face hair=mdl_chr_skr-sail-00_hair]]
-[title title=Kawasaki Sakura EP.03 GoGo Live Parade!]
+[title title=Sakura Kawasaki EP.03 GoGo Live Parade!]
 [bgm bgm=sud_bgm_adv_outside-01 clip=\{"_startTime":0.0,"_duration":68.1228097045,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_tension-01 clip=\{"_startTime":73.5228097045,"_duration":24.2207973621,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_plan-01 clip=\{"_startTime":103.886347795,"_duration":61.377425337,"_easeInDuration":0.0,"_easeOutDuration":1.0,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

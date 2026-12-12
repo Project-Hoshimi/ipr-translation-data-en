@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=radio-00-noon src=env_adv_2d_radio-00-noon] backgrounds=[background id=tokyotown-00-noon src=env_adv_2d_tokyotown-00-noon] backgrounds=[background id=env_adv_3d_office-01-000-noon src=env_adv_3d_office-01-000-noon]]
 [actorgroup actors=[actor id=kkr body=mdl_chr_kkr-schl-00_body face=mdl_chr_kkr-base-00_face hair=mdl_chr_kkr-base-00_hair]]
-[title title=Akazaki Kokoro Episode 2 A devil… No‚ It’s kana]
+[title title=Kokoro Akazaki Episode 2 A devil… No‚ It’s kana]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":0.0,"_duration":69.5558257578,"_easeInDuration":0.0,"_easeOutDuration":1.0,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_comical-01 clip=\{"_startTime":70.7,"_duration":30.9988359609,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_outside-01 clip=\{"_startTime":102.1988359609,"_duration":18.1759212814,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

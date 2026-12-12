@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=mall-00-noon src=env_adv_2d_mall-00-noon] backgrounds=[background id=designoffice-00-noon src=env_adv_2d_designoffice-00-noon]]
 [actorgroup actors=[actor id=yu body=mdl_chr_yu-casl-01_body face=mdl_chr_yu-base-00_face hair=mdl_chr_yu-hair-10_hair] actors=[actor id=rui body=mdl_chr_rui-casl-01_body face=mdl_chr_rui-base-00_face hair=mdl_chr_rui-base-00_hair] actors=[actor id=ski body=mdl_chr_ski-casl-01_body face=mdl_chr_ski-base-00_face hair=mdl_chr_ski-base-00_hair]]
-[title title=Suzumura Yu Episode 3 Making My Dream Birthday Come True]
+[title title=Yu Suzumura Episode 3 Making My Dream Birthday Come True]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":1.3999998887,"_duration":32.0438772836,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_comical-01 clip=\{"_startTime":35.3772106169,"_duration":64.6002542335,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_plan-01 clip=\{"_startTime":102.0441360947,"_duration":60.2832601865,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

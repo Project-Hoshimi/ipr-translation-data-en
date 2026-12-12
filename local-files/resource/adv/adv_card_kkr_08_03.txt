@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=hokkastreet-00-noon src=env_adv_2d_hokkastreet-00-noon] backgrounds=[background id=stagesleeves-00-noon src=env_adv_2d_stagesleeves-00-noon] backgrounds=[background id=circularstage-00-noon src=env_adv_2d_circularstage-00-noon]]
 [actorgroup actors=[actor id=kkr body=mdl_chr_kkr-casl-01_body face=mdl_chr_kkr-base-00_face hair=mdl_chr_kkr-base-00_hair]]
-[title title=Akazaki Kokoro Episode 3 I Love Hokkaido!]
+[title title=Kokoro Akazaki Episode 3 I Love Hokkaido!]
 [bgm bgm=sud_bgm_adv_comical-01 clip=\{"_startTime":1.0333333333,"_duration":11.5518592278,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_meeting-01 clip=\{"_startTime":16.208344811,"_duration":57.8249869964,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_pop-01 clip=\{"_startTime":75.5586139933,"_duration":56.9668248397,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

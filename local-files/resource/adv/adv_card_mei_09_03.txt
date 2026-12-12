@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=tokyoconference-00-noon src=env_adv_2d_tokyoconference-00-noon] backgrounds=[background id=dressingroom-00-noon src=env_adv_2d_dressingroom-00-noon]]
 [actorgroup actors=[actor id=mei body=mdl_chr_mei-casl-01_body face=mdl_chr_mei-base-00_face hair=mdl_chr_mei-base-00_hair]]
-[title title=Hayasaka Mei 3 My Face is Getting Hot]
+[title title=Mei Hayasaka 3 My Face is Getting Hot]
 [bgm bgm=sud_bgm_adv_tension-01 clip=\{"_startTime":1.6666667064,"_duration":40.902743725,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_tokyo-01 clip=\{"_startTime":44.8666666667,"_duration":40.4101966023,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_happy-01 clip=\{"_startTime":85.776863269,"_duration":29.5819717089,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

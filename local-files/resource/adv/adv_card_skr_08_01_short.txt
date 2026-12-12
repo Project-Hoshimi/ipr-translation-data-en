@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=onsenlobby-00-noon src=env_adv_2d_onsenlobby-00-noon] backgrounds=[background id=schoolyard-00-noon src=env_adv_2d_schoolyard-00-noon]]
 [actorgroup actors=[actor id=skr body=mdl_chr_skr-casl-00_body face=mdl_chr_skr-base-00_face hair=mdl_chr_skr-base-00_hair]]
-[title title=Kawasaki Sakura Episode 1 I'll Do My Best‚ Coach!]
+[title title=Sakura Kawasaki Episode 1 I'll Do My Best‚ Coach!]
 [bgm bgm=sud_bgm_adv_main-01 clip=\{"_startTime":0.0,"_duration":36.0258937041,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_plan-01 clip=\{"_startTime":40.0268016497,"_duration":23.2730368454,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [fade from=1 to=0 clip=\{"_startTime":0.0,"_duration":0.8,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

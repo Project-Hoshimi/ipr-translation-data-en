@@ -1,6 +1,6 @@
 [backgroundgroup backgrounds=[background id=famires-00-night src=env_adv_2d_famires-00-night] backgrounds=[background id=dressingroom-00-noon src=env_adv_2d_dressingroom-00-noon] backgrounds=[background id=bigpool-00-noon src=env_adv_2d_bigpool-00-noon]]
 [actorgroup actors=[actor id=rio body=mdl_chr_rio-trng-00_body face=mdl_chr_rio-base-00_face hair=mdl_chr_rio-base-00_hair]]
-[title title=Kanzaki Rio Episode 3 Stubborn Manager]
+[title title=Rio Kanzaki Episode 3 Stubborn Manager]
 [actorlayoutgroup layouts=[actorlayout id=rio] clip=\{"_startTime":0.0,"_duration":0.0,"_easeInDuration":0.0,"_easeOutDuration":0.0,"_blendInDuration":-1.0,"_blendOutDuration":-1.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_tension-01 clip=\{"_startTime":0.0,"_duration":62.5631074828,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_meeting-01 clip=\{"_startTime":67.8333333333,"_duration":40.9333333334,"_easeInDuration":0.0,"_easeOutDuration":1.0,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]

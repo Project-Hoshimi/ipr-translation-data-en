@@ -1,7 +1,7 @@
 [backgroundgroup backgrounds=[background id=dressingroom-00-noon src=env_adv_2d_dressingroom-00-noon] backgrounds=[background id=3d_way_night src=env_adv_3d_office-01-000-noon] backgrounds=[background id=stagesleeves-00-noon src=env_adv_2d_stagesleeves-00-noon]]
 [actorgroup actors=[actor id=rui body=mdl_chr_rui-idol-00_body face=mdl_chr_rui-base-00_face hair=mdl_chr_rui-base-00_hair others=mdl_prp_smartphone-normal-l00_smartphone]]
 [actorrenderer id=rui assets=mdl_prp_smartphone-normal-l00_smartphone]
-[title title=Tendo Rui Ep.02 With Big Wings]
+[title title=Rui Tendo Ep.02 With Big Wings]
 [bgm bgm=sud_bgm_adv_serious-01 clip=\{"_startTime":0.0,"_duration":51.649976349,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_trouble-01 clip=\{"_startTime":59.4028557778,"_duration":25.6770495972,"_easeInDuration":0.0,"_easeOutDuration":1.0,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
 [bgm bgm=sud_bgm_adv_tri-01 clip=\{"_startTime":94.1903591714,"_duration":18.5652611575,"_easeInDuration":0.0,"_easeOutDuration":0.5,"_blendInDuration":0.0,"_blendOutDuration":0.0,"_mixInEaseType":1,"_mixOutEaseType":1,"_timeScale":1.0\}]
