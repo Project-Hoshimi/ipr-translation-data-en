@@ -26737,6 +26737,26 @@
     "cd-time-music-hsm-018-26-1115-close-shoot|description": "Start: Baton of Radiance Songs",
     "cd-time-music-hsm-018-26-1115-close|description": "Period: Baton of Radiance Songs",
     "cd-time-music-hsm-018-26-1115-showcase-music|description": "Start: Baton of Radiance Songs",
-    "cd-time-music-hsm-018-26-1115|description": "Start: Baton of Radiance Songs"
+    "cd-time-music-hsm-018-26-1115|description": "Start: Baton of Radiance Songs",
+    "cd-manager_level_gte-100-109-ms-w-phase-003-close-261201|description": "Manager Lv100-109_ms_w-phase003",
+    "cd-manager_level_gte-110-119-ms-w-phase-003-close-261201|description": "Manager Lv110-119_ms_w-phase003",
+    "cd-manager_level_gte-120-129-ms-w-phase-003-close-261201|description": "Manager Lv120-129_ms_w-phase003",
+    "cd-manager_level_gte-130-139-ms-w-phase-003-close-261201|description": "Manager Lv130-139_ms_w-phase003",
+    "cd-manager_level_gte-140-149-ms-w-phase-003-close-261201|description": "Manager Lv140-149_ms_w-phase003",
+    "cd-manager_level_gte-150-159-ms-w-phase-003-close-261201|description": "Manager Lv150-159_ms_w-phase003",
+    "cd-manager_level_gte-160-ms-w-phase-003-close-261201|description": "Manager Lv160_ms_w-phase003",
+    "cd-manager_level_gte-20-close|description": "Manager Lv20",
+    "cd-manager_level_gte-50-59-ms-w-phase-003-close-261201|description": "Manager Lv50-59_ms_w-phase003",
+    "cd-manager_level_gte-60-69-ms-w-phase-003-close-261201|description": "Manager Lv60-69_ms_w-phase003",
+    "cd-manager_level_gte-70-79-ms-w-phase-003-close-261201|description": "Manager Lv70-79_ms_w-phase003",
+    "cd-manager_level_gte-80-89-ms-w-phase-003-close-261201|description": "Manager Lv80-89_ms_w-phase003",
+    "cd-manager_level_gte-90-99-ms-w-phase-003-close-261201|description": "Manager Lv90-99_ms_w-phase003",
+    "cd-shop_dress-shop-21-1224-close|description": "Costume Shop & Notice (12/24 12:00~)",
+    "cd-time-exchange-26-1201-close|description": "Exchange Shop Closed",
+    "cd-time-exchange-gacha_point-26-1201-close|description": "Period Setting_Exchange Shop November",
+    "cd-time-exchange-idle_medal-26-1201-close|description": "Period Setting_Exchange Shop November",
+    "cd-time-exchange-league_medal-26-1201-close|description": "Period Setting_Exchange Shop November",
+    "cd-time-exchange-pvp_medal-26-1201-close|description": "Period Setting_Exchange Shop November",
+    "cd-time-gacha-beginner-fs-set-bloom-25-1224-banner-end|description": "Limited to 72 hours from game start"
   }
 }
