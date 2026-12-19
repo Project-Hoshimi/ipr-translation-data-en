@@ -12,5 +12,5 @@ The latest release is the app's update feed.
 Pushing an unchanged `version.txt` is a no-op: the workflow's tag guard detects the
 existing release and skips creating a duplicate.
 
-This repository is a sanitized mirror; the source of truth is a private repository.
+This repository is the source of truth for the translation data.
 
